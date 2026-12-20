@@ -14,7 +14,7 @@ A curated directory of sources for discovering indie apps, creative websites, AI
 - [编辑精选、评测与周刊](#编辑精选、评测与周刊)（9）
 - [新品发布与创业目录](#新品发布与创业目录)（28）
 
-[**App Store 全球榜单 → 175 个国家和地区**](APP-STORE.md) · 按地区查看应用与游戏免费榜、付费榜及分类入口。
+[**App Store 全球榜单 → 175 个国家和地区**](APP-STORE.md) · iPhone、iPad、Mac 各分类免费榜与付费榜已展开。直达 [中国大陆](app-store/cn.md) · [美国](app-store/us.md) · [日本](app-store/jp.md) · [新加坡](app-store/sg.md)。
 
 目录按主题组织，组内顺序不表示优先级。各来源的入口可继续展开至地区、分类或分页，页面返回条数不代表采集上限。† 表示仅通过页面快照补查。
 
